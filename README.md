@@ -1,3 +1,5 @@
+# MutaCraft: A Hybrid Mutation-De Novo Algorithm for Accelerated Protein Binder Design
+
 ## Abstract
 De novo protein binder design using AlphaFold-based methods has enabled rapid generation of novel binding interfaces, but current pipelines rely on repeated cold-start trajectories, leading to low sample efficiency, particularly for difficult targets. At the same time, purely mutational strategies risk becoming trapped in local optima and failing to explore novel binding modes. 
 
